@@ -1,0 +1,6 @@
+{
+  "name": "The Creation of Adam — Luminous Particle Simulation",
+  "description": "Cinematic golden particle animation inspired by Michelangelo's The Creation of Adam, with live interactive canvas and complete Python Pygame + NumPy source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
