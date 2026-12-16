@@ -1,3 +1,12 @@
+> Crimson Eye - a real-time 3D spherical ASCII eye.
+> 148x74 crimson-and-bone character grid.
+> Spring-damped gaze tracking physics.
+> Anatomical eyelid shading and blinking.
+> CRT-style ASCII bloom effects.
+> 60fps desktop app built with pygame-ce.
+> Interactive React/TypeScript Canvas port.
+> Windows cursor tracking and glitch effects.
+
 # Eye - Crimson
 
 Real-time **3D Spherical Ink ASCII Eye** rendered across a `148 × 74` (`10,952` glyphs) crimson-and-bone character grid with spring-damped gaze physics, anatomical eyelid shading, and CRT-style ASCII bloom.
